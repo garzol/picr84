@@ -1,0 +1,7 @@
+/dist/
+/nbproject/
+*.o
+*.d
+*.plist
+*.bak
+
